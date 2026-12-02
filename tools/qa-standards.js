@@ -200,7 +200,13 @@ for (const missing of expected) add("sitemap.xml", `page missing from sitemap: $
 for (const [loc, date] of lastmods.map((match) => [match[1], match[2]])) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) add("sitemap.xml", `bad lastmod on ${loc}: ${date}`);
   if (/\/guides$/.test(loc)) {
-    if (date !== "2026-12-01") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-01`);
+    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
+  } else if (/\/guides\/vat-on-energy-saving-materials$/.test(loc)) {
+    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
+  } else if (/\/guides\/vat-on-online-advertising-and-software$/.test(loc)) {
+    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
+  } else if (/\/guides\/vat-for-education$/.test(loc)) {
+    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
   } else if (/\/guides\/how-to-pay-vat$/.test(loc)) {
     if (date !== "2026-12-01") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-01`);
   } else if (/\/guides\/vat-annual-accounting-scheme$/.test(loc)) {
