@@ -225,6 +225,43 @@ for (const [loc, date] of lastmods.map((match) => [match[1], match[2]])) {
   }
 }
 
+/* ------------------------------- date sync ------------------------------- */
+// The visible review date, the Article dateModified and the sitemap lastmod
+// must agree on every page. 404 has no dates and is not in the sitemap.
+
+const MONTHS = {
+  january: "01", february: "02", march: "03", april: "04", may: "05", june: "06",
+  july: "07", august: "08", september: "09", october: "10", november: "11", december: "12",
+};
+const lastmodByUrl = new Map(lastmods.map((match) => [match[1].replace(SITE, ""), match[2]]));
+
+for (const abs of pages) {
+  const name = rel(abs);
+  if (name === "404.html") continue;
+  const html = fs.readFileSync(abs, "utf8");
+  const url = "/" + (name === "index.html" ? "" : name.replace(/\.html$/, ""));
+  const byline = html.match(/Last (?:reviewed|updated)\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/i);
+  const modified = [...html.matchAll(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/g)].map((match) => match[1]);
+  const meta = (html.match(/property="article:modified_time" content="(\d{4}-\d{2}-\d{2})"/) || [])[1];
+  const sitemapDate = lastmodByUrl.get(url);
+
+  if (!byline) {
+    add(name, "no visible review date");
+    continue;
+  }
+  const month = MONTHS[byline[2].toLowerCase()];
+  if (!month) {
+    add(name, `unreadable visible review date: ${byline[0]}`);
+    continue;
+  }
+  const visible = `${byline[3]}-${month}-${String(byline[1]).padStart(2, "0")}`;
+  if (new Set(modified).size > 1) add(name, `dateModified values disagree: ${[...new Set(modified)].join(", ")}`);
+  if (!modified.length) add(name, "no dateModified in JSON-LD");
+  else if (modified[0] !== visible) add(name, `dateModified ${modified[0]} != visible ${visible}`);
+  if (meta && meta !== visible) add(name, `article:modified_time ${meta} != visible ${visible}`);
+  if (sitemapDate && sitemapDate !== visible) add(name, `sitemap lastmod ${sitemapDate} != visible ${visible}`);
+}
+
 /* -------------------------------- redirects ------------------------------ */
 
 const redirects = fs.readFileSync(path.join(ROOT, "_redirects"), "utf8");
