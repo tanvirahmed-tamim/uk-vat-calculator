@@ -197,24 +197,31 @@ for (const loc of locs) {
 }
 for (const missing of expected) add("sitemap.xml", `page missing from sitemap: ${missing}`);
 
+const pinnedLastmods = {
+  "/guides": "2026-12-05",
+  "/guides/vat-on-energy-saving-materials": "2026-12-02",
+  "/guides/vat-on-online-advertising-and-software": "2026-12-02",
+  "/guides/vat-for-education": "2026-12-02",
+  "/guides/how-to-pay-vat": "2026-12-01",
+  "/guides/vat-annual-accounting-scheme": "2026-12-01",
+  "/guides/quoting-inc-vs-ex-vat-prices": "2026-11-21",
+  "/guides/vat-on-delivery-postage-packaging": "2026-11-29",
+  "/guides/tour-operators-margin-scheme": "2026-12-05",
+  "/guides/vat-for-taxis-and-private-hire": "2026-12-05",
+  "/guides/vat-margin-scheme": "2026-12-05",
+  "/guides/vat-by-business-type": "2026-12-05",
+  "/guides/vat-calculation": "2026-12-05",
+  "/guides/vat-for-hospitality": "2026-12-05",
+  "/guides/vat-for-motor-trade": "2026-12-05",
+  "/guides/vat-changes-2027": "2026-12-05",
+  "/calculators/margin-scheme": "2026-12-05",
+};
+
 for (const [loc, date] of lastmods.map((match) => [match[1], match[2]])) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) add("sitemap.xml", `bad lastmod on ${loc}: ${date}`);
-  if (/\/guides$/.test(loc)) {
-    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
-  } else if (/\/guides\/vat-on-energy-saving-materials$/.test(loc)) {
-    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
-  } else if (/\/guides\/vat-on-online-advertising-and-software$/.test(loc)) {
-    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
-  } else if (/\/guides\/vat-for-education$/.test(loc)) {
-    if (date !== "2026-12-02") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-02`);
-  } else if (/\/guides\/how-to-pay-vat$/.test(loc)) {
-    if (date !== "2026-12-01") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-01`);
-  } else if (/\/guides\/vat-annual-accounting-scheme$/.test(loc)) {
-    if (date !== "2026-12-01") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-12-01`);
-  } else if (/\/guides\/quoting-inc-vs-ex-vat-prices$/.test(loc)) {
-    if (date !== "2026-11-21") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-11-21`);
-  } else if (/\/guides\/vat-on-delivery-postage-packaging$/.test(loc)) {
-    if (date !== "2026-11-29") add("sitemap.xml", `${loc} lastmod ${date} expected 2026-11-29`);
+  const pathname = loc.replace(SITE, "");
+  if (pinnedLastmods[pathname] && date !== pinnedLastmods[pathname]) {
+    add("sitemap.xml", `${loc} lastmod ${date} expected ${pinnedLastmods[pathname]}`);
   }
 }
 
