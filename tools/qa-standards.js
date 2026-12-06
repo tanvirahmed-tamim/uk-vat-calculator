@@ -207,13 +207,13 @@ const pinnedLastmods = {
   "/guides/quoting-inc-vs-ex-vat-prices": "2026-11-21",
   "/guides/vat-on-delivery-postage-packaging": "2026-11-29",
   "/guides/tour-operators-margin-scheme": "2026-12-05",
-  "/guides/vat-for-taxis-and-private-hire": "2026-12-05",
+  "/guides/vat-for-taxis-and-private-hire": "2026-12-07",
   "/guides/vat-margin-scheme": "2026-12-05",
   "/guides/vat-by-business-type": "2026-12-05",
   "/guides/vat-calculation": "2026-12-07",
   "/guides/vat-for-hospitality": "2026-12-05",
   "/guides/vat-for-motor-trade": "2026-12-05",
-  "/guides/vat-changes-2027": "2026-12-05",
+  "/guides/vat-changes-2027": "2026-12-07",
   "/calculators/margin-scheme": "2026-12-05",
 };
 
