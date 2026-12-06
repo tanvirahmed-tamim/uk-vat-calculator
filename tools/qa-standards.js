@@ -210,7 +210,7 @@ const pinnedLastmods = {
   "/guides/vat-for-taxis-and-private-hire": "2026-12-05",
   "/guides/vat-margin-scheme": "2026-12-05",
   "/guides/vat-by-business-type": "2026-12-05",
-  "/guides/vat-calculation": "2026-12-05",
+  "/guides/vat-calculation": "2026-12-07",
   "/guides/vat-for-hospitality": "2026-12-05",
   "/guides/vat-for-motor-trade": "2026-12-05",
   "/guides/vat-changes-2027": "2026-12-05",
