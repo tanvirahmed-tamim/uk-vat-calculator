@@ -200,7 +200,7 @@ for (const missing of expected) add("sitemap.xml", `page missing from sitemap: $
 const pinnedLastmods = {
   "/guides": "2026-12-05",
   "/guides/vat-on-energy-saving-materials": "2026-12-02",
-  "/guides/vat-on-online-advertising-and-software": "2026-12-02",
+  "/guides/vat-on-online-advertising-and-software": "2026-12-07",
   "/guides/vat-for-education": "2026-12-02",
   "/guides/how-to-pay-vat": "2026-12-01",
   "/guides/vat-annual-accounting-scheme": "2026-12-01",
@@ -209,7 +209,7 @@ const pinnedLastmods = {
   "/guides/tour-operators-margin-scheme": "2026-12-05",
   "/guides/vat-for-taxis-and-private-hire": "2026-12-07",
   "/guides/vat-margin-scheme": "2026-12-05",
-  "/guides/vat-by-business-type": "2026-12-05",
+  "/guides/vat-by-business-type": "2026-12-07",
   "/guides/vat-calculation": "2026-12-07",
   "/guides/vat-for-hospitality": "2026-12-05",
   "/guides/vat-for-motor-trade": "2026-12-05",
