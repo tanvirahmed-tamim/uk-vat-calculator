@@ -202,7 +202,7 @@ const pinnedLastmods = {
   "/guides/vat-on-energy-saving-materials": "2026-12-02",
   "/guides/vat-on-online-advertising-and-software": "2026-12-07",
   "/guides/vat-for-education": "2026-12-02",
-  "/guides/how-to-pay-vat": "2026-12-01",
+  "/guides/how-to-pay-vat": "2026-12-10",
   "/guides/vat-annual-accounting-scheme": "2026-12-01",
   "/guides/quoting-inc-vs-ex-vat-prices": "2026-11-21",
   "/guides/vat-on-delivery-postage-packaging": "2026-11-29",
