@@ -198,7 +198,7 @@ for (const loc of locs) {
 for (const missing of expected) add("sitemap.xml", `page missing from sitemap: ${missing}`);
 
 const pinnedLastmods = {
-  "/guides": "2026-12-05",
+  "/guides": "2026-12-10",
   "/guides/vat-on-energy-saving-materials": "2026-12-02",
   "/guides/vat-on-online-advertising-and-software": "2026-12-07",
   "/guides/vat-for-education": "2026-12-02",
@@ -209,11 +209,11 @@ const pinnedLastmods = {
   "/guides/tour-operators-margin-scheme": "2026-12-05",
   "/guides/vat-for-taxis-and-private-hire": "2026-12-07",
   "/guides/vat-margin-scheme": "2026-12-05",
-  "/guides/vat-by-business-type": "2026-12-07",
+  "/guides/vat-by-business-type": "2026-12-10",
   "/guides/vat-calculation": "2026-12-07",
   "/guides/vat-for-hospitality": "2026-12-05",
   "/guides/vat-for-motor-trade": "2026-12-05",
-  "/guides/vat-changes-2027": "2026-12-07",
+  "/guides/vat-changes-2027": "2026-12-10",
   "/calculators/margin-scheme": "2026-12-05",
 };
 
