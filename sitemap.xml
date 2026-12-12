@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://vatinuk.co.uk/calculators/flat-rate-scheme</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://vatinuk.co.uk/calculators/margin-scheme</loc>
@@ -150,7 +150,7 @@
   </url>
   <url>
     <loc>https://vatinuk.co.uk/guides/vat-for-freelancers</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://vatinuk.co.uk/guides/vat-for-hospitality</loc>
@@ -170,7 +170,11 @@
   </url>
   <url>
     <loc>https://vatinuk.co.uk/guides/vat-flat-rate-scheme-vs-standard</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://vatinuk.co.uk/guides/vat-limited-cost-trader</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://vatinuk.co.uk/guides/vat-fuel-scale-charge</loc>
@@ -329,7 +333,8 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    2026-12-12
+    <loc>https://vatinuk.co.uk/guides/vat-flat-rate-percentages</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://vatinuk.co.uk/guides/vat-return-boxes</loc>
