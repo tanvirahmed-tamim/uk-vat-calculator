@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" style="max-width:100%;height:auto" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">VAT repayment timeline</title>
+<desc id="d">Timeline of a VAT repayment: the return shows a credit, HMRC receives it, the usual repayment is within 30 days and paid to a bank account or by payable order. A check can take longer. Late repayment interest is the Bank of England base rate minus 1 percent, with a minimum of 0.5 percent.</desc>
+<g>
+<rect x="0" y="0" width="600" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="600" height="6" fill="#2563eb"/>
+<text x="30" y="42" font-size="30" font-weight="700" fill="#0f172a">VAT repayment timeline</text>
+<text x="30" y="72" font-size="24" font-weight="400" fill="#475569">What happens after a credit return</text>
+<line x1="46" y1="112" x2="46" y2="322" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="46" cy="108" r="17" fill="#2563eb"/>
+<text x="46" y="117" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="82" y="104" font-size="25" font-weight="700" fill="#0f172a" data-maxw="500">Return shows a credit</text>
+<text x="82" y="134" font-size="24" font-weight="400" fill="#475569" data-maxw="500">Box 4 is higher, so box 5 is a credit</text>
+<circle cx="46" cy="178" r="17" fill="#2563eb"/>
+<text x="46" y="187" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="82" y="174" font-size="25" font-weight="700" fill="#0f172a" data-maxw="500">HMRC receives the return</text>
+<text x="82" y="204" font-size="24" font-weight="400" fill="#475569" data-maxw="500">The 30 day clock starts on arrival</text>
+<circle cx="46" cy="248" r="17" fill="#2563eb"/>
+<text x="46" y="257" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="82" y="244" font-size="25" font-weight="700" fill="#0f172a" data-maxw="500">Usual repayment within 30 days</text>
+<text x="82" y="274" font-size="24" font-weight="400" fill="#475569" data-maxw="500">Paid to your bank or by payable order</text>
+<circle cx="46" cy="318" r="17" fill="#2563eb"/>
+<text x="46" y="327" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="82" y="314" font-size="25" font-weight="700" fill="#0f172a" data-maxw="500">If HMRC checks the return</text>
+<text x="82" y="344" font-size="24" font-weight="400" fill="#475569" data-maxw="500">A check can move it outside 30 days</text>
+<rect x="30" y="366" width="540" height="64" rx="10" fill="#eff6ff" stroke="#dbeafe" stroke-width="2"/>
+<text x="48" y="392" font-size="24" font-weight="700" fill="#0f172a" data-maxw="504">If HMRC is late: repayment interest</text>
+<text x="48" y="418" font-size="24" font-weight="600" fill="#475569" data-maxw="504">Base rate minus 1%, minimum 0.5%</text>
+</g>
+</svg>
