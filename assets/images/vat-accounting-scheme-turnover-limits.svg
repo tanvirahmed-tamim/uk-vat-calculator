@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" style="max-width:100%;height:auto" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">VAT accounting scheme turnover limits</title>
+<desc id="d">Bar chart of VAT scheme turnover limits. Flat Rate Scheme joins at 150,000 pounds and leaves at 230,000 pounds. Cash accounting and annual accounting join at 1.35 million pounds and leave at 1.6 million pounds. Standard accounting has no turnover limit.</desc>
+<g>
+<rect x="0" y="0" width="600" height="450" fill="#ffffff"/>
+<rect x="0" y="0" width="600" height="6" fill="#2563eb"/>
+<text x="30" y="48" font-size="30" font-weight="700" fill="#0f172a">VAT scheme turnover limits</text>
+<text x="30" y="80" font-size="24" font-weight="400" fill="#475569">Join and leave limits by scheme</text>
+<text x="30" y="120" font-size="24" font-weight="700" fill="#0f172a" data-maxw="540">Flat Rate Scheme (0 to £230,000)</text>
+<rect x="30" y="132" width="352" height="34" rx="6" fill="#2563eb"/>
+<text x="44" y="155" font-size="24" font-weight="600" fill="#ffffff" data-maxw="324">Join at £150,000</text>
+<rect x="30" y="174" width="540" height="34" rx="6" fill="#dbeafe"/>
+<text x="44" y="197" font-size="24" font-weight="600" fill="#0f172a" data-maxw="512">Leave above £230,000</text>
+<text x="30" y="246" font-size="24" font-weight="700" fill="#0f172a" data-maxw="540">Cash and annual (0 to £1.6m)</text>
+<rect x="30" y="258" width="456" height="34" rx="6" fill="#2563eb"/>
+<text x="44" y="281" font-size="24" font-weight="600" fill="#ffffff" data-maxw="428">Join at £1.35m</text>
+<rect x="30" y="300" width="540" height="34" rx="6" fill="#dbeafe"/>
+<text x="44" y="323" font-size="24" font-weight="600" fill="#0f172a" data-maxw="512">Leave above £1.6m</text>
+<line x1="30" y1="362" x2="570" y2="362" stroke="#e2e8f0" stroke-width="2"/>
+<text x="30" y="398" font-size="24" font-weight="600" fill="#475569" data-maxw="540">Standard accounting has no turnover limit.</text>
+</g>
+</svg>
