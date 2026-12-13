@@ -30,3 +30,27 @@
 /site.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=3600
+
+/
+  Strict-Transport-Security: max-age=31536000
+
+/index.html
+  Strict-Transport-Security: max-age=31536000
+
+/guides/how-to-remove-vat
+  Strict-Transport-Security: max-age=31536000
+
+/guides/how-to-remove-vat.html
+  Strict-Transport-Security: max-age=31536000
+
+/guides/reclaiming-vat-expenses
+  Strict-Transport-Security: max-age=31536000
+
+/guides/reclaiming-vat-expenses.html
+  Strict-Transport-Security: max-age=31536000
+
+/guides/vat-bad-debt-relief
+  Strict-Transport-Security: max-age=31536000
+
+/guides/vat-bad-debt-relief.html
+  Strict-Transport-Security: max-age=31536000
