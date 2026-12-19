@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>VAT Fraction Calculator: Extract VAT From a Gross Price</title>
-    <meta name="description" content="Find the VAT inside a gross price with the 1/6 and 1/21 fractions. Enter a gross amount and rate to get the VAT element and net price." />
+    <title>VAT Fraction Calculator: Extract VAT at 20%, 5% and Any Rate</title>
+    <meta name="description" content="Free VAT fraction calculator. Extract the VAT inside a gross price at 20%, 5% or any rate, with the 1/6 and 1/21 fractions and a worked example." />
     <link rel="canonical" href="https://vatinuk.co.uk/calculators/vat-fraction" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <meta name="author" content="VAT in UK team" />
@@ -15,8 +15,8 @@
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="VAT in UK" />
     <meta property="og:locale" content="en_GB" />
-    <meta property="og:title" content="VAT Fraction Calculator: Extract VAT From a Gross Price" />
-    <meta property="og:description" content="Find the VAT inside a gross price with the 1/6 and 1/21 fractions. Enter a gross amount and rate to get the VAT element and net price." />
+    <meta property="og:title" content="VAT Fraction Calculator: Extract VAT at 20%, 5% and Any Rate" />
+    <meta property="og:description" content="Free VAT fraction calculator. Extract the VAT inside a gross price at 20%, 5% or any rate, with the 1/6 and 1/21 fractions and a worked example." />
     <meta property="og:url" content="https://vatinuk.co.uk/calculators/vat-fraction" />
     <meta property="og:image" content="https://vatinuk.co.uk/assets/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -24,8 +24,8 @@
     <meta property="og:image:alt" content="VAT in UK - free UK VAT calculators and guides" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="VAT Fraction Calculator: Extract VAT From a Gross Price" />
-    <meta name="twitter:description" content="Find the VAT inside a gross price with the 1/6 and 1/21 fractions. Enter a gross amount and rate to get the VAT element and net price." />
+    <meta name="twitter:title" content="VAT Fraction Calculator: Extract VAT at 20%, 5% and Any Rate" />
+    <meta name="twitter:description" content="Free VAT fraction calculator. Extract the VAT inside a gross price at 20%, 5% or any rate, with the 1/6 and 1/21 fractions and a worked example." />
     <meta name="twitter:image" content="https://vatinuk.co.uk/assets/og-image.png" />
 
 
@@ -91,7 +91,7 @@
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-19",
       "citation": [
         {
           "@type": "CreativeWork",
@@ -146,7 +146,7 @@
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
       "inLanguage": "en-GB",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-19",
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
@@ -156,8 +156,9 @@
         "priceCurrency": "GBP"
       },
       "featureList": [
-        "VAT fraction at 20%, 5%, 17.5% or a custom rate",
-        "Net and VAT split from a gross amount",
+        "VAT fraction at 20%, 5%, 17.5%, 0% or a custom rate",
+        "Extract the VAT element and net price from a gross amount",
+        "Shows the VAT fraction and formula used",
         "Rounded to the nearest penny"
       ],
       "citation": [
@@ -175,6 +176,98 @@
           "@type": "CreativeWork",
           "name": "GOV.UK: VAT rates",
           "url": "https://www.gov.uk/vat-rates"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://vatinuk.co.uk/calculators/vat-fraction#howto",
+      "name": "How to extract VAT from a gross price",
+      "description": "Use the VAT fraction calculator to split a VAT-inclusive amount into net and VAT.",
+      "totalTime": "PT1M",
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "VAT fraction calculator"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Enter the gross amount from the invoice, receipt or quote."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Enter the VAT rate, or tap 20%, 5% or 0%."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "Read the VAT element, net price and fraction. The formula box shows the calculation."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vatinuk.co.uk/calculators/vat-fraction#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the VAT fraction the same as the VAT rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The VAT rate is a percentage of the net amount, while the VAT fraction is the VAT share of the gross amount. At 20% the rate is 20%, but the fraction of the gross price is 1/6."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the VAT fraction at 5%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 5% the VAT fraction is 5 divided by 105, which simplifies to 1/21 of the gross amount. On a £105 gross price, the VAT is £5.00 and the net is £100.00. At 20% the fraction is 20 divided by 120, or 1/6."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the VAT on £120 including VAT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 20%, £120 including VAT contains £20.00 of VAT and a net price of £100.00. The VAT fraction is 1/6, so divide the gross amount by 6. At 5%, £120 including VAT contains £5.71 of VAT and £114.29 net."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this work for margin scheme invoices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A margin scheme invoice normally does not show VAT separately, and VAT is calculated on the dealer's margin rather than the full selling price. Use the margin scheme calculator for second-hand goods and used vehicles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which rate should I enter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the rate that applied at the tax point. Most goods and services are 20%, domestic energy and some other supplies are 5%, and zero-rated supplies contain no VAT. For historical invoices, use the rate in force at the tax point, such as 15% or 17.5%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the calculator for the 5% domestic energy rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enter the gross amount and choose 5%, or type 5 in the rate box. The calculator divides by 21 to extract the VAT. For example, £105 gross at 5% contains £5.00 of VAT and a £100.00 net amount."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the calculator work for zero-rated items?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose 0% and the calculator returns the full amount as the net price with £0.00 VAT. Zero-rated goods and services still count as taxable supplies for VAT registration and records, so keep the invoice for your records."
+          }
         }
       ]
     }
@@ -237,11 +330,15 @@
         </nav>
         <div class="max-w-3xl">
           <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">Specialist calculator</p>
-          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">VAT fraction calculator</h1>
+          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">VAT Fraction Calculator UK: Extract VAT From a Gross Price</h1>
           <p class="mt-3 text-sm font-medium text-slate-500">
-            By the VAT in UK team &middot; Last reviewed 7 December 2026
+            By the VAT in UK team &middot; Last reviewed 19 December 2026
           </p>
           <p class="mt-5 text-lg leading-relaxed text-slate-600">VAT is a fraction of the gross price, not a percentage of it. This calculator extracts the VAT element from any VAT-inclusive amount.</p>
+          <div class="mt-6 rounded-xl border border-blue-200 bg-blue-50 p-5">
+            <p class="text-[10px] font-bold uppercase tracking-[0.14em] text-blue-700">The short answer</p>
+            <p class="mt-2 text-sm leading-relaxed text-slate-700">To extract VAT from a gross price at 20%, divide by 6. At 5%, divide by 21. Enter the gross amount and rate to get the VAT element and net price instantly. For example, £120 gross at 20% contains £20.00 of VAT and a £100.00 net price.</p>
+          </div>
         </div>
 
         <div class="mt-10 grid gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
@@ -330,7 +427,7 @@
         </div>
 
         <article class="article-body mt-12 max-w-3xl">
-          <h2>What a VAT fraction is</h2>
+          <h2>What is a VAT fraction?</h2>
           <p>
             A VAT fraction converts a VAT-inclusive amount into the VAT it contains. It is not the
             same as the VAT rate. At 20%, the VAT fraction is <strong>1/6</strong>: one sixth of the
@@ -342,34 +439,45 @@
             117.5 = 7/47.
           </p>
 
-          <h2>Why you cannot just subtract 20%</h2>
+          <h2>Why is VAT not 20% of the gross price?</h2>
           <p>
-            Subtracting 20% from a gross price removes a fifth of the gross, but VAT is only a sixth
-            of the gross at the standard rate. On &pound;120, subtracting 20% gives &pound;96, while
-            the correct net is &pound;100 and the VAT is &pound;20.
+            Because VAT is charged on the net amount, it is one sixth of the gross at 20%, not one
+            fifth. Subtracting 20% from a gross price removes a fifth of the gross. On &pound;120,
+            subtracting 20% gives &pound;96, while the correct net is &pound;100 and the VAT is
+            &pound;20.
           </p>
           <p>
             The fraction method avoids that error because it starts from the relationship between
             net, VAT and gross: gross = net &times; 1.20, so VAT = gross &times; (0.20 &divide; 1.20).
           </p>
 
-          <h2>Common VAT fractions</h2>
+          <h2>VAT fraction table: 20%, 17.5%, 15%, 12.5% and 5%</h2>
           <div class="table-wrap">
             <table>
-              <caption>VAT fraction by rate</caption>
+              <caption>VAT fraction by rate and the VAT inside a &pound;120 gross price</caption>
               <thead>
                 <tr><th scope="col">Rate</th><th scope="col">Fraction of gross</th><th scope="col">VAT on &pound;120</th><th scope="col">Net</th></tr>
               </thead>
               <tbody>
                 <tr><td>20%</td><td>1/6</td><td>&pound;20.00</td><td>&pound;100.00</td></tr>
                 <tr><td>17.5%</td><td>7/47</td><td>&pound;17.87</td><td>&pound;102.13</td></tr>
+                <tr><td>15%</td><td>3/23</td><td>&pound;15.65</td><td>&pound;104.35</td></tr>
+                <tr><td>12.5%</td><td>1/9</td><td>&pound;13.33</td><td>&pound;106.67</td></tr>
                 <tr><td>5%</td><td>1/21</td><td>&pound;5.71</td><td>&pound;114.29</td></tr>
                 <tr><td>0%</td><td>0</td><td>&pound;0.00</td><td>&pound;120.00</td></tr>
               </tbody>
             </table>
           </div>
 
-          <h2>When to use it</h2>
+          <h2>How do I use the VAT fraction calculator?</h2>
+          <ol>
+            <li>Enter the gross amount from the invoice, receipt or quote.</li>
+            <li>Enter the VAT rate, or tap 20%, 5% or 0%.</li>
+            <li>Read the VAT element, net price and fraction. The formula box shows the calculation.</li>
+          </ol>
+
+          <h2>When should you use a VAT fraction?</h2>
+          <p>Use a VAT fraction when you know the VAT-inclusive total and need the VAT inside it, for example:</p>
           <ul>
             <li>You have a receipt showing only a VAT-inclusive total.</li>
             <li>You need the input tax on a purchase but the invoice does not split it out.</li>
@@ -377,15 +485,16 @@
             <li>You are entering gross takings into software that expects a net figure.</li>
           </ul>
 
-          <h2>Rounding</h2>
+          <h2>How should I round the VAT?</h2>
           <p>
-            The calculator rounds the VAT to the nearest penny and takes the net as the remainder, so
-            the two always add back to the gross. On a gross of &pound;10.00 at 20%, VAT is
-            &pound;1.67 and net is &pound;8.33.
+            Round the VAT to the nearest penny, then take the net as the gross minus the rounded VAT.
+            The calculator does this, so the two always add back to the gross. On a gross of
+            &pound;10.00 at 20%, VAT is &pound;1.67 and net is &pound;8.33.
           </p>
           <p>
             For a full explanation of the reverse calculation, read
-            <a href="/guides/how-to-remove-vat">how to remove VAT from a gross price</a>.
+            <a href="/guides/how-to-remove-vat">how to remove VAT from a gross price</a>. For the
+            current rates, see <a href="/guides/vat-rates">UK VAT rates</a>.
           </p>
         </article>
 
@@ -397,28 +506,49 @@
                 Is the VAT fraction the same as the VAT rate?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. The rate is a percentage of the net amount. The fraction is the VAT share of the gross amount. At 20% the rate is 20% but the fraction of the gross is 1/6.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. The VAT rate is a percentage of the net amount, while the VAT fraction is the VAT share of the gross amount. At 20% the rate is 20%, but the fraction of the gross price is 1/6.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
                 What is the VAT fraction at 5%?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">At 5% the fraction is 5 ÷ 105 = 1/21 of the gross amount. On £105 gross, the VAT is £5 and the net is £100.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">At 5% the VAT fraction is 5 divided by 105, which simplifies to 1/21 of the gross amount. On a £105 gross price, the VAT is £5.00 and the net is £100.00. At 20% the fraction is 20 divided by 120, or 1/6.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                What is the VAT on £120 including VAT?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">At 20%, £120 including VAT contains £20.00 of VAT and a net price of £100.00. The VAT fraction is 1/6, so divide the gross amount by 6. At 5%, £120 including VAT contains £5.71 of VAT and £114.29 net.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
                 Does this work for margin scheme invoices?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. A margin scheme invoice normally does not show VAT separately, and VAT is calculated on the dealer's margin rather than the full selling price. Use the margin scheme calculator instead.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. A margin scheme invoice normally does not show VAT separately, and VAT is calculated on the dealer's margin rather than the full selling price. Use the margin scheme calculator for second-hand goods and used vehicles.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
                 Which rate should I enter?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Enter the rate that applied at the tax point. Most goods and services are 20%, domestic energy and some other supplies are 5%, and zero-rated supplies contain no VAT.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Enter the rate that applied at the tax point. Most goods and services are 20%, domestic energy and some other supplies are 5%, and zero-rated supplies contain no VAT. For historical invoices, use the rate in force at the tax point, such as 15% or 17.5%.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                Can I use the calculator for the 5% domestic energy rate?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Yes. Enter the gross amount and choose 5%, or type 5 in the rate box. The calculator divides by 21 to extract the VAT. For example, £105 gross at 5% contains £5.00 of VAT and a £100.00 net amount.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                Does the calculator work for zero-rated items?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Yes. Choose 0% and the calculator returns the full amount as the net price with £0.00 VAT. Zero-rated goods and services still count as taxable supplies for VAT registration and records, so keep the invoice for your records.</div>
             </details>
           </div>
         </section>
@@ -468,7 +598,7 @@
               <span class="text-slate-500">(Guidance)</span>
             </li>
           </ul>
-          <p class="mt-4 text-xs text-slate-500">Sources checked 13 November 2026. Not tax or legal advice.</p>
+          <p class="mt-4 text-xs text-slate-500">Sources checked 19 December 2026. Not tax or legal advice.</p>
         </section>
 
 <div class="mt-12 max-w-3xl rounded-2xl border border-blue-200 bg-blue-50 p-6">

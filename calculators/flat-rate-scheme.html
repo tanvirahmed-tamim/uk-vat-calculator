@@ -82,7 +82,7 @@
       "@type": "WebPage",
       "@id": "https://vatinuk.co.uk/calculators/flat-rate-scheme#webpage",
       "url": "https://vatinuk.co.uk/calculators/flat-rate-scheme",
-      "name": "Flat Rate VAT Calculator for the UK Flat Rate Scheme",
+      "name": "Flat Rate VAT Calculator UK",
       "description": "Free flat rate VAT calculator for UK businesses. Enter VAT-inclusive turnover, your sector rate, the first-year discount or the 16.5% limited cost rate.",
       "inLanguage": "en-GB",
       "isPartOf": {
@@ -91,7 +91,7 @@
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-19",
       "citation": [
         {
           "@type": "CreativeWork",
@@ -147,8 +147,8 @@
     {
       "@type": "WebApplication",
       "@id": "https://vatinuk.co.uk/calculators/flat-rate-scheme#app",
-      "name": "Flat Rate VAT Calculator for the UK Flat Rate Scheme",
-      "headline": "Flat Rate VAT Calculator for the UK Flat Rate Scheme",
+      "name": "Flat Rate VAT Calculator UK: Sector Rates and Limited Cost Test",
+      "headline": "Flat Rate VAT Calculator UK: Sector Rates and Limited Cost Test",
       "description": "Free flat rate VAT calculator for UK businesses. Enter VAT-inclusive turnover, your sector rate, the first-year discount or the 16.5% limited cost rate.",
       "url": "https://vatinuk.co.uk/calculators/flat-rate-scheme",
       "applicationCategory": "FinanceApplication",
@@ -157,7 +157,7 @@
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
       "inLanguage": "en-GB",
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-19",
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
@@ -167,9 +167,11 @@
         "priceCurrency": "GBP"
       },
       "featureList": [
-        "HMRC flat rate percentages by business type",
-        "First-year 1% discount",
-        "Limited cost business rate of 16.5%"
+        "HMRC flat rate percentages for 54 business types",
+        "First-year 1 percentage point discount",
+        "Limited cost business rate of 16.5%",
+        "Shows the flat rate, VAT payable and turnover after flat-rate VAT",
+        "Explains the £150,000 joining limit and £230,000 leaving limit"
       ],
       "citation": [
         {
@@ -196,6 +198,36 @@
           "@type": "CreativeWork",
           "name": "HMRC: Group and divisional registration (VAT Notice 700/2)",
           "url": "https://www.gov.uk/guidance/group-and-divisional-registration-vat-notice-7002"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://vatinuk.co.uk/calculators/flat-rate-scheme#howto",
+      "name": "How to calculate VAT under the Flat Rate Scheme",
+      "description": "Use the Flat Rate VAT calculator to find your sector rate and the VAT payable on VAT-inclusive turnover.",
+      "totalTime": "PT1M",
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "Flat Rate VAT calculator"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Enter your VAT-inclusive turnover for the period, which is sales plus the VAT you charged."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Choose your business type from the sector list."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "Tick First year as a VAT-registered business or Limited cost business if either applies, then read the rate and VAT payable."
         }
       ]
     },
@@ -240,7 +272,7 @@
           "name": "What is the turnover limit for the Flat Rate Scheme?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "£150,000 or less of VAT-exclusive taxable turnover in the next 12 months. If you expect to go over it, you must leave the scheme. The calculation itself uses VAT-inclusive turnover, so the two limits measure different things."
+            "text": "You can join if your VAT-exclusive taxable turnover for the next 12 months is £150,000 or less. You must leave if total VAT-inclusive income for the year ending is more than £230,000, though you may stay if the next 12 months will not exceed £191,500."
           }
         },
         {
@@ -257,6 +289,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. The 1 percentage point reduction applies to the sector rate and to the 16.5% limited cost rate, so a limited cost business pays 15.5% in its first year. The reduction runs from the date of VAT registration, not the date the business started trading."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Flat Rate Scheme rate depend on my business type?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each sector has its own HMRC percentage, ranging from 4% for retailing food and children's clothing to 14.5% for accountancy, legal services and labour-only construction. A limited cost business pays 16.5% regardless of sector. Check the current full list before choosing a rate."
           }
         }
       ]
@@ -320,9 +360,9 @@
         </nav>
         <div class="max-w-3xl">
           <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">Scheme</p>
-          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Flat Rate VAT Calculator for the UK Flat Rate Scheme</h1>
+          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Flat Rate VAT Calculator UK: Sector Rates and Limited Cost Test</h1>
           <p class="mt-3 text-sm font-medium text-slate-500">
-            By the VAT in UK team &middot; Last reviewed 12 December 2026
+            By the VAT in UK team &middot; Last reviewed 19 December 2026
           </p>
           <p class="mt-5 text-lg leading-relaxed text-slate-600">The Flat Rate Scheme charges VAT as a percentage of VAT-inclusive turnover, not net sales. Pick your business type to see the rate and the amount payable.</p>
 
@@ -482,15 +522,16 @@
         </div>
 
         <article class="article-body mt-12 max-w-3xl">
-          <h2 id="key-facts">Key facts</h2>
+          <h2 id="key-facts">Flat Rate Scheme calculator key facts</h2>
           <div class="table-wrap">
             <table>
-              <caption>Flat Rate Scheme: key facts</caption>
+              <caption>Flat Rate Scheme: key facts (checked 19 December 2026)</caption>
               <thead>
                 <tr><th scope="col">Item</th><th scope="col">Position</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Turnover limit</th><td>£150,000, excluding VAT</td></tr>
+                <tr><th scope="row">Joining limit</th><td>£150,000 of VAT-exclusive taxable turnover in the next 12 months</td></tr>
+                <tr><th scope="row">Leaving limit</th><td>More than £230,000 of VAT-inclusive income in the year ending; you may stay if the next 12 months will be £191,500 or less</td></tr>
                 <tr><th scope="row">Limited cost rate</th><td>16.5%</td></tr>
                 <tr><th scope="row">First-year discount</th><td>1 percentage point off the rate</td></tr>
                 <tr><th scope="row">Calculation base</th><td>VAT-inclusive turnover</td></tr>
@@ -500,6 +541,13 @@
               </tbody>
             </table>
           </div>
+
+          <h2 id="how-to">How do I use the Flat Rate VAT calculator?</h2>
+          <ol>
+            <li>Enter your VAT-inclusive turnover for the period, which is sales plus the VAT you charged.</li>
+            <li>Choose your business type from the sector list.</li>
+            <li>Tick First year as a VAT-registered business or Limited cost business if either applies, then read the rate and VAT payable.</li>
+          </ol>
 
           <h2 id="how">How does the Flat Rate Scheme calculator work?</h2>
           <p>
@@ -526,9 +574,13 @@
             <li>You are not closely associated with another business, and you have not joined a margin or capital goods scheme.</li>
           </ul>
           <p>
-            The scheme cannot be combined with the Cash Accounting Scheme, and a business that goes
-            over &pound;150,000 must leave. That limit is on VAT-exclusive turnover, unlike the
-            calculation itself, which uses VAT-inclusive turnover.
+            The scheme cannot be combined with the Cash Accounting Scheme. The &pound;150,000 joining
+            limit is on VAT-exclusive turnover, unlike the calculation itself, which uses
+            VAT-inclusive turnover. Once on the scheme, you must leave if total VAT-inclusive income
+            for the year ending is more than &pound;230,000, unless HMRC is satisfied that income for
+            the next 12 months will not exceed &pound;191,500. Read the
+            <a href="/guides/vat-flat-rate-percentages">Flat Rate Scheme percentages guide</a> for
+            the full sector list.
           </p>
 
           <h2 id="limited">What is the limited cost business test?</h2>
@@ -590,9 +642,11 @@
 
           <h2 id="leaving">How do you leave the Flat Rate Scheme?</h2>
           <p>
-            You can leave voluntarily, and you must leave if you stop being eligible, for example by
-            going over &pound;150,000. On leaving you account for VAT on stock and assets on hand under
-            the normal rules, so the exit cost is worth planning before you join.
+            You can leave voluntarily, and you must leave if you stop being eligible, for example if
+            VAT-inclusive income for the year ending is more than &pound;230,000 and HMRC is not
+            satisfied that the next 12 months will stay at or below &pound;191,500. On leaving you
+            account for VAT on stock and assets on hand under the normal rules, so the exit cost is
+            worth planning before you join.
           </p>
         </article>
 
@@ -632,7 +686,7 @@
                 What is the turnover limit for the Flat Rate Scheme?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">£150,000 or less of VAT-exclusive taxable turnover in the next 12 months. If you expect to go over it, you must leave the scheme. The calculation itself uses VAT-inclusive turnover, so the two limits measure different things.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">You can join if your VAT-exclusive taxable turnover for the next 12 months is £150,000 or less. You must leave if total VAT-inclusive income for the year ending is more than £230,000, though you may stay if the next 12 months will not exceed £191,500.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
@@ -647,6 +701,13 @@
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
               <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Yes. The 1 percentage point reduction applies to the sector rate and to the 16.5% limited cost rate, so a limited cost business pays 15.5% in its first year. The reduction runs from the date of VAT registration, not the date the business started trading.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                Does the Flat Rate Scheme rate depend on my business type?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Yes. Each sector has its own HMRC percentage, ranging from 4% for retailing food and children's clothing to 14.5% for accountancy, legal services and labour-only construction. A limited cost business pays 16.5% regardless of sector. Check the current full list before choosing a rate.</div>
             </details>
           </div>
         </section>
@@ -700,7 +761,7 @@
               <span class="text-slate-500">(HMRC notice)</span>
             </li>
           </ul>
-          <p class="mt-4 text-xs text-slate-500">Sources checked 12 December 2026. Not tax or legal advice.</p>
+          <p class="mt-4 text-xs text-slate-500">Sources checked 19 December 2026. Not tax or legal advice.</p>
         </section>
 
 <div class="mt-12 max-w-3xl rounded-2xl border border-blue-200 bg-blue-50 p-6">

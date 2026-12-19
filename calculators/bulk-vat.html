@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bulk VAT Calculator: Add or Remove VAT on a List</title>
-    <meta name="description" content="Paste one amount per line to add or remove VAT at 20%, 5%, 0% or a custom rate. Get net, VAT and gross for every line, plus totals and a CSV copy." />
+    <title>Free Bulk VAT Calculator UK: Add or Remove VAT on a List</title>
+    <meta name="description" content="Free bulk VAT calculator. Paste up to 500 amounts to add or remove VAT at 20%, 5% or a custom rate. Get net, VAT and gross per line and copy as CSV." />
     <link rel="canonical" href="https://vatinuk.co.uk/calculators/bulk-vat" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <meta name="author" content="VAT in UK team" />
@@ -15,8 +15,8 @@
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="VAT in UK" />
     <meta property="og:locale" content="en_GB" />
-    <meta property="og:title" content="Bulk VAT Calculator: Add or Remove VAT on a List" />
-    <meta property="og:description" content="Paste one amount per line to add or remove VAT at 20%, 5%, 0% or a custom rate. Get net, VAT and gross for every line, plus totals and a CSV copy." />
+    <meta property="og:title" content="Free Bulk VAT Calculator UK: Add or Remove VAT on a List" />
+    <meta property="og:description" content="Free bulk VAT calculator. Paste up to 500 amounts to add or remove VAT at 20%, 5% or a custom rate. Get net, VAT and gross per line and copy as CSV." />
     <meta property="og:url" content="https://vatinuk.co.uk/calculators/bulk-vat" />
     <meta property="og:image" content="https://vatinuk.co.uk/assets/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -24,8 +24,8 @@
     <meta property="og:image:alt" content="VAT in UK - free UK VAT calculators and guides" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Bulk VAT Calculator: Add or Remove VAT on a List" />
-    <meta name="twitter:description" content="Paste one amount per line to add or remove VAT at 20%, 5%, 0% or a custom rate. Get net, VAT and gross for every line, plus totals and a CSV copy." />
+    <meta name="twitter:title" content="Free Bulk VAT Calculator UK: Add or Remove VAT on a List" />
+    <meta name="twitter:description" content="Free bulk VAT calculator. Paste up to 500 amounts to add or remove VAT at 20%, 5% or a custom rate. Get net, VAT and gross per line and copy as CSV." />
     <meta name="twitter:image" content="https://vatinuk.co.uk/assets/og-image.png" />
 
 
@@ -91,7 +91,7 @@
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
-      "dateModified": "2026-11-10",
+      "dateModified": "2026-12-19",
       "citation": [
         {
           "@type": "CreativeWork",
@@ -146,7 +146,7 @@
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
       "inLanguage": "en-GB",
-      "dateModified": "2026-11-10",
+      "dateModified": "2026-12-19",
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
@@ -157,9 +157,10 @@
       },
       "featureList": [
         "Add or remove VAT on up to 500 lines at once",
-        "Standard, reduced, zero or a custom rate",
+        "Standard 20%, reduced 5%, zero 0% or a custom rate",
         "Line-by-line net, VAT and gross with totals",
-        "Copy the results as CSV"
+        "Copy the results as CSV",
+        "Runs in your browser with no sign-up"
       ],
       "citation": [
         {
@@ -176,6 +177,106 @@
           "@type": "CreativeWork",
           "name": "GOV.UK: VAT rates",
           "url": "https://www.gov.uk/vat-rates"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://vatinuk.co.uk/calculators/bulk-vat#howto",
+      "name": "How to add or remove VAT from a list of amounts",
+      "description": "Use the bulk VAT calculator to add or remove VAT on up to 500 amounts in one run.",
+      "totalTime": "PT2M",
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "Bulk VAT calculator"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Paste one net or gross amount per line into the amounts box."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Choose Add VAT to net or Remove VAT from gross, then pick the rate."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "Read the line-by-line breakdown and totals. Select Copy results as CSV to reuse them."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vatinuk.co.uk/calculators/bulk-vat#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many lines can I paste at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The calculator processes the first 500 non-blank lines in one run. That covers most invoice batches and keeps the page responsive. Split longer exports into separate batches and add the totals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the total differ from my spreadsheet by a penny?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rounding. This tool rounds VAT on each line and then sums the rounded figures. A spreadsheet that sums first and rounds once can land a penny away. Neither is wrong, but a return should match the invoices actually issued."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I mix 20% and 5% items in one list?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. One rate applies to the whole batch. Run the 20% lines first, then the 5% lines, then any zero-rated lines, and add the totals. Mixing rates in one run would apply a single rate to every line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the calculator store or send my amounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The calculation runs entirely in your browser, nothing is uploaded to a server, and the list is not saved after you close the page. Copy the CSV results before you close the tab if you need a record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use an old rate such as 17.5%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose Custom rate and enter 17.5. Historical invoices should use the rate that applied at the tax point, not today's rate. The main historical standard rates are 15%, 17.5% and 20%, and HMRC guidance lists every change."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add VAT to a list of amounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the net amounts, one per line, choose Add VAT and pick the rate. The calculator adds VAT at the chosen rate to each line and shows the gross total. At 20%, multiply each net amount by 1.20."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I remove VAT from a list of gross amounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the VAT-inclusive amounts, one per line, choose Remove VAT and pick the rate. At 20%, the calculator divides each gross amount by 1.20 to find the net and takes the remaining sixth as VAT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I copy the results into Excel or a spreadsheet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Select Copy results as CSV to copy line number, net, VAT and gross in comma-separated format. Paste into Excel, Google Sheets or accounting software. For a single amount, the main VAT calculator is quicker."
+          }
         }
       ]
     }
@@ -238,11 +339,15 @@
         </nav>
         <div class="max-w-3xl">
           <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">Calculation</p>
-          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Bulk VAT calculator</h1>
+          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Bulk VAT Calculator UK: Add or Remove VAT on a List</h1>
           <p class="mt-3 text-sm font-medium text-slate-500">
-            By the VAT in UK team &middot; Last reviewed 10 November 2026
+            By the VAT in UK team &middot; Last reviewed 19 December 2026
           </p>
           <p class="mt-5 text-lg leading-relaxed text-slate-600">Paste a column of amounts and get a line-by-line VAT breakdown with totals. Useful for a batch of invoices, a spreadsheet export or a mixed-price order book.</p>
+          <div class="mt-6 rounded-xl border border-blue-200 bg-blue-50 p-5">
+            <p class="text-[10px] font-bold uppercase tracking-[0.14em] text-blue-700">The short answer</p>
+            <p class="mt-2 text-sm leading-relaxed text-slate-700">Paste one amount per line, choose a rate and direction, and the calculator adds or removes VAT on up to 500 lines at once. Each line shows net, VAT and gross, with totals and a CSV copy. At 20%, remove VAT by dividing the gross amount by 6.</p>
+          </div>
         </div>
 
         <div class="mt-10 grid gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
@@ -351,6 +456,32 @@
         </div>
 
         <article class="article-body mt-12 max-w-3xl">
+          <h2 id="key-facts">Bulk VAT calculator key facts</h2>
+          <div class="table-wrap">
+            <table>
+              <caption>Bulk VAT calculator: key facts (checked 19 December 2026)</caption>
+              <thead>
+                <tr><th scope="col">Item</th><th scope="col">Detail</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Lines per run</th><td>Up to 500 non-blank lines</td></tr>
+                <tr><th scope="row">Rates</th><td>20% standard, 5% reduced, 0% zero or a custom rate</td></tr>
+                <tr><th scope="row">Directions</th><td>Add VAT to net amounts, or remove VAT from gross amounts</td></tr>
+                <tr><th scope="row">Rounding</th><td>VAT rounded to the nearest penny on each line, then totalled</td></tr>
+                <tr><th scope="row">Output</th><td>Line-by-line net, VAT and gross, totals, and a CSV copy</td></tr>
+                <tr><th scope="row">Privacy</th><td>Runs in your browser; amounts are not uploaded or saved</td></tr>
+                <tr><th scope="row">Source</th><td>HMRC VAT Notice 700 and GOV.UK VAT rates</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="how-to">How do I use the bulk VAT calculator?</h2>
+          <ol>
+            <li>Paste one net or gross amount per line into the amounts box.</li>
+            <li>Choose Add VAT to net or Remove VAT from gross, then pick the rate.</li>
+            <li>Read the line-by-line breakdown and totals. Select Copy results as CSV to reuse them.</li>
+          </ol>
+
           <h2 id="table">Line-by-line results</h2>
           <div class="table-wrap">
             <table>
@@ -389,11 +520,11 @@
           </p>
           <p id="bulk-status" class="sr-only" role="status" aria-live="polite"></p>
 
-          <h2 id="rounding">Round each line, not just the total</h2>
+          <h2 id="rounding">Why is VAT rounded on each line?</h2>
           <p>
-            VAT is charged on each supply, so the calculator rounds the VAT on every line to the
-            nearest penny and then adds the rounded figures. That matches what an invoice shows when
-            each line carries its own VAT amount.
+            Because VAT is charged on each supply, so the calculator rounds the VAT on every line to
+            the nearest penny and then adds the rounded figures. That matches what an invoice shows
+            when each line carries its own VAT amount.
           </p>
           <p>
             A single rounding step on the total can differ by a few pence. On ten lines that is
@@ -402,12 +533,12 @@
             rather than mixing the two.
           </p>
 
-          <h2 id="mixed">Mixed rates need separate runs</h2>
+          <h2 id="mixed">Can I mix VAT rates in one bulk run?</h2>
           <p>
-            One rate applies to the whole batch. If an order contains standard-rated, reduced-rated
-            and zero-rated lines, run the standard-rated lines first, then the reduced-rated lines,
-            then the zero-rated lines, and add the three totals. Mixing them in one run would apply a
-            single rate to everything.
+            No. One rate applies to the whole batch. If an order contains standard-rated,
+            reduced-rated and zero-rated lines, run the standard-rated lines first, then the
+            reduced-rated lines, then the zero-rated lines, and add the three totals. Mixing them in
+            one run would apply a single rate to everything.
           </p>
           <div class="table-wrap">
             <table>
@@ -426,17 +557,19 @@
             </table>
           </div>
 
-          <h2 id="two-formulas">The two formulas behind the tool</h2>
+          <h2 id="two-formulas">What are the bulk VAT formulas?</h2>
           <p class="formula">Add VAT: VAT = net &times; rate &divide; 100</p>
           <p class="formula">Remove VAT: net = gross &divide; (1 + rate &divide; 100)</p>
           <p>
             Removing VAT is not the same as subtracting the rate. At 20%, subtracting a fifth of a
             &pound;120 gross price gives &pound;96, but the correct net is &pound;100 and the VAT is
             &pound;20. The calculator uses the division method, so the figures stay consistent with
-            the <a href="/guides/how-to-remove-vat">removing VAT guide</a>.
+            the <a href="/guides/how-to-remove-vat">removing VAT guide</a>. For the full explanation
+            of the rate and the fraction, use the
+            <a href="/calculators/vat-fraction">VAT fraction calculator</a>.
           </p>
 
-          <h2 id="reconcile">Reconciling a batch with your VAT return</h2>
+          <h2 id="reconcile">How do I reconcile a bulk total with my VAT return?</h2>
           <p>
             The tool gives you net, VAT and gross totals for the batch. To reconcile, compare those
             totals with the sales daybook or the VAT account for the same period, not with the bank
@@ -454,7 +587,7 @@
             total to agree.
           </p>
 
-          <h2 id="wrong-tool">When bulk is the wrong tool</h2>
+          <h2 id="wrong-tool">When should you not use a bulk VAT calculator?</h2>
           <p>
             Bulk arithmetic assumes each line is an ordinary taxable supply at one rate. That is true
             for most invoice runs, but not for every business:
@@ -472,7 +605,7 @@
             VAT accounting method you have agreed with HMRC.
           </p>
 
-          <h2 id="limits">What the tool does not do</h2>
+          <h2 id="limits">What the bulk VAT calculator does not do</h2>
           <ul>
             <li>It does not decide the VAT rate for a product. That depends on the supply, not the arithmetic.</li>
             <li>It does not account for retail scheme or margin scheme calculations, which start from different figures.</li>
@@ -488,7 +621,7 @@
                 How many lines can I paste at once?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">The calculator processes the first 500 non-blank lines. That is enough for a large invoice run and keeps the page responsive. Split longer exports into batches.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">The calculator processes the first 500 non-blank lines in one run. That covers most invoice batches and keeps the page responsive. Split longer exports into separate batches and add the totals.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
@@ -502,21 +635,42 @@
                 Can I mix 20% and 5% items in one list?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. One rate is applied to the whole batch. Run the 20% lines, then the 5% lines, then any zero-rated lines, and add the totals.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. One rate applies to the whole batch. Run the 20% lines first, then the 5% lines, then any zero-rated lines, and add the totals. Mixing rates in one run would apply a single rate to every line.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
                 Does the calculator store or send my amounts?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. The calculation runs in your browser, nothing is uploaded, and the list is not saved after you close the page.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">No. The calculation runs entirely in your browser, nothing is uploaded to a server, and the list is not saved after you close the page. Copy the CSV results before you close the tab if you need a record.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
                 Can I use an old rate such as 17.5%?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Yes. Choose Custom rate and enter 17.5. Historical invoices should be checked at the rate in force at the tax point.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Yes. Choose Custom rate and enter 17.5. Historical invoices should use the rate that applied at the tax point, not today's rate. The main historical standard rates are 15%, 17.5% and 20%, and HMRC guidance lists every change.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                How do I add VAT to a list of amounts?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Enter the net amounts, one per line, choose Add VAT and pick the rate. The calculator adds VAT at the chosen rate to each line and shows the gross total. At 20%, multiply each net amount by 1.20.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                How do I remove VAT from a list of gross amounts?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Enter the VAT-inclusive amounts, one per line, choose Remove VAT and pick the rate. At 20%, the calculator divides each gross amount by 1.20 to find the net and takes the remaining sixth as VAT.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                Can I copy the results into Excel or a spreadsheet?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Yes. Select Copy results as CSV to copy line number, net, VAT and gross in comma-separated format. Paste into Excel, Google Sheets or accounting software. For a single amount, the main VAT calculator is quicker.</div>
             </details>
           </div>
         </section>
@@ -558,7 +712,7 @@
               <span class="text-slate-500">(Guidance)</span>
             </li>
           </ul>
-          <p class="mt-4 text-xs text-slate-500">Sources checked 13 November 2026. Not tax or legal advice.</p>
+          <p class="mt-4 text-xs text-slate-500">Sources checked 19 December 2026. Not tax or legal advice.</p>
         </section>
 
 <div class="mt-12 max-w-3xl rounded-2xl border border-blue-200 bg-blue-50 p-6">

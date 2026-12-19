@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>VAT on Expenses Calculator: Recover Input Tax</title>
-    <meta name="description" content="Turn a VAT-inclusive business expense into net cost and input tax, then apply a business-use percentage to see how much VAT you can usually reclaim." />
+    <title>VAT on Expenses Calculator UK: Recoverable Input Tax (Free)</title>
+    <meta name="description" content="Free calculator: turn a VAT-inclusive expense into net cost and input tax, apply a business-use percentage and see the VAT you can usually reclaim." />
     <link rel="canonical" href="https://vatinuk.co.uk/calculators/vat-on-expenses" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <meta name="author" content="VAT in UK team" />
@@ -15,8 +15,8 @@
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="VAT in UK" />
     <meta property="og:locale" content="en_GB" />
-    <meta property="og:title" content="VAT on Expenses Calculator: Recover Input Tax" />
-    <meta property="og:description" content="Turn a VAT-inclusive business expense into net cost and input tax, then apply a business-use percentage to see how much VAT you can usually reclaim." />
+    <meta property="og:title" content="VAT on Expenses Calculator UK: Recoverable Input Tax (Free)" />
+    <meta property="og:description" content="Free calculator: turn a VAT-inclusive expense into net cost and input tax, apply a business-use percentage and see the VAT you can usually reclaim." />
     <meta property="og:url" content="https://vatinuk.co.uk/calculators/vat-on-expenses" />
     <meta property="og:image" content="https://vatinuk.co.uk/assets/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -24,8 +24,8 @@
     <meta property="og:image:alt" content="VAT in UK - free UK VAT calculators and guides" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="VAT on Expenses Calculator: Recover Input Tax" />
-    <meta name="twitter:description" content="Turn a VAT-inclusive business expense into net cost and input tax, then apply a business-use percentage to see how much VAT you can usually reclaim." />
+    <meta name="twitter:title" content="VAT on Expenses Calculator UK: Recoverable Input Tax (Free)" />
+    <meta name="twitter:description" content="Free calculator: turn a VAT-inclusive expense into net cost and input tax, apply a business-use percentage and see the VAT you can usually reclaim." />
     <meta name="twitter:image" content="https://vatinuk.co.uk/assets/og-image.png" />
 
 
@@ -91,7 +91,7 @@
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
-      "dateModified": "2026-11-10",
+      "dateModified": "2026-12-19",
       "citation": [
         {
           "@type": "Legislation",
@@ -146,7 +146,7 @@
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
       "inLanguage": "en-GB",
-      "dateModified": "2026-11-10",
+      "dateModified": "2026-12-19",
       "publisher": {
         "@id": "https://vatinuk.co.uk/#organisation"
       },
@@ -158,7 +158,10 @@
       "featureList": [
         "Net and VAT split from a gross expense",
         "Reclaimable percentage for mixed business use",
-        "Private-use share shown separately"
+        "Private-use share shown separately",
+        "Works at 20%, 5%, 0% or a custom rate",
+        "Shows the VAT fraction and calculation used",
+        "Runs in your browser with no sign-up"
       ],
       "citation": [
         {
@@ -175,6 +178,98 @@
           "@type": "CreativeWork",
           "name": "HMRC: Record keeping (VAT Notice 700/21)",
           "url": "https://www.gov.uk/guidance/record-keeping-for-vat-notice-70021"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://vatinuk.co.uk/calculators/vat-on-expenses#howto",
+      "name": "How to calculate reclaimable VAT on an expense",
+      "description": "Use the VAT on expenses calculator to split a gross expense and apply a business-use percentage.",
+      "totalTime": "PT1M",
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "VAT on expenses calculator"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Enter the gross expense from the receipt or invoice, including VAT."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Choose the VAT rate, usually 20%, or tap a quick-rate button."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "Enter the business-use percentage, then read the net cost, VAT and reclaimable amount."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vatinuk.co.uk/calculators/vat-on-expenses#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I reclaim all the VAT on a business expense?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes if the expense is entirely for business use, you hold a valid VAT invoice and it relates to taxable supplies. Mixed-use costs and blocked categories reduce or remove the claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I work out the VAT on a gross receipt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply the gross amount by the VAT fraction. At 20% the fraction is 1/6, so a £120 gross expense contains £20 of VAT and £100 of net cost. At 5% the fraction is 1/21, so £105 gross contains £5 of VAT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I reclaim VAT on client entertaining?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no. VAT on business entertainment for UK clients is blocked, so you cannot usually reclaim it. Some overseas entertaining can be treated differently, so check the specific rules before claiming and keep the invoices with your records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I use something partly privately?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reclaim only the business proportion of the VAT, and keep a reasonable record of how you worked out the split. For cars and fuel, separate rules and fuel scale charges apply, and VAT on most cars is blocked altogether."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I reclaim VAT on a car or fuel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VAT on most cars available for private use is blocked, even if the car is also used for business. Fuel VAT can usually be reclaimed only if you apply the fuel scale charge or repay the private-use element. Check the car and fuel rules before claiming."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What records do I need to reclaim VAT on expenses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep a valid VAT invoice for the expense, or a receipt where a simplified invoice is allowed, and note the business purpose. Record how any business-use percentage was worked out. If you use Making Tax Digital software, check it records the reclaimable proportion rather than the full VAT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much VAT can I reclaim on a £120 expense with 80% business use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A £120 gross expense at 20% contains £20 of VAT and £100 of net cost. With 80% business use, the reclaimable VAT is £16 and the non-reclaimable VAT is £4. The business bears the £4 as a cost unless a different apportionment applies."
+          }
         }
       ]
     }
@@ -237,11 +332,15 @@
         </nav>
         <div class="max-w-3xl">
           <p class="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">Specialist calculator</p>
-          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">VAT on expenses calculator</h1>
+          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">VAT on Expenses Calculator UK: Recover Input Tax</h1>
           <p class="mt-3 text-sm font-medium text-slate-500">
-            By the VAT in UK team &middot; Last reviewed 10 November 2026
+            By the VAT in UK team &middot; Last reviewed 19 December 2026
           </p>
           <p class="mt-5 text-lg leading-relaxed text-slate-600">Most VAT on business costs is recoverable, but private use and blocked categories reduce the claim. Start with the VAT inside the gross amount.</p>
+          <div class="mt-6 rounded-xl border border-blue-200 bg-blue-50 p-5">
+            <p class="text-[10px] font-bold uppercase tracking-[0.14em] text-blue-700">The short answer</p>
+            <p class="mt-2 text-sm leading-relaxed text-slate-700">Enter the gross expense and the VAT rate to split out the VAT, then apply your business-use percentage. On a £120 gross expense at 20% with 80% business use, the VAT is £20 and £16 is usually reclaimable. The remaining £4 is private or non-reclaimable.</p>
+          </div>
         </div>
 
         <div class="mt-10 grid gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
@@ -353,14 +452,40 @@
         </div>
 
         <article class="article-body mt-12 max-w-3xl">
-          <h2>Input tax in one paragraph</h2>
+          <h2>VAT on expenses calculator key facts</h2>
+          <div class="table-wrap">
+            <table>
+              <caption>VAT on expenses: key facts (checked 19 December 2026)</caption>
+              <thead>
+                <tr><th scope="col">Item</th><th scope="col">Detail</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Input</th><td>Gross (VAT-inclusive) expense, VAT rate and business-use percentage</td></tr>
+                <tr><th scope="row">VAT fraction</th><td>At 20% divide gross by 6; at 5% divide gross by 21</td></tr>
+                <tr><th scope="row">Reclaimable VAT</th><td>VAT on the expense &times; business-use percentage</td></tr>
+                <tr><th scope="row">To claim</th><td>Business purpose, a valid VAT invoice and supplies that are not exempt</td></tr>
+                <tr><th scope="row">Blocked</th><td>UK client entertaining, most cars for private use, goods used only for exempt supplies</td></tr>
+                <tr><th scope="row">Cars and fuel</th><td>Separate rules and fuel scale charges apply</td></tr>
+                <tr><th scope="row">Sources</th><td>VATA 1994 section 24, VAT Notice 700 and VAT Notice 700/21</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>How do I use the VAT on expenses calculator?</h2>
+          <ol>
+            <li>Enter the gross expense from the receipt or invoice, including VAT.</li>
+            <li>Choose the VAT rate, usually 20%, or tap a quick-rate button.</li>
+            <li>Enter the business-use percentage, then read the net cost, VAT and reclaimable amount.</li>
+          </ol>
+
+          <h2>What is input tax?</h2>
           <p>
             Input tax is the VAT a VAT-registered business pays on purchases for the business. It is
             offset against output tax on the VAT return. To claim it, the cost normally needs to be
             for business use, supported by a valid VAT invoice, and linked to taxable supplies.
           </p>
 
-          <h2>Extracting the VAT</h2>
+          <h2>How do I extract VAT from a gross expense?</h2>
           <p>
             Receipts usually show a VAT-inclusive total. To find the VAT, use the VAT fraction rather
             than subtracting the rate:
@@ -371,7 +496,7 @@
             Subtracting 20% from &pound;120 would give &pound;96, which is wrong.
           </p>
 
-          <h2>Mixed business and private use</h2>
+          <h2>How do I claim VAT on mixed business and private use?</h2>
           <p>
             If an expense is partly private, only the business proportion of the VAT is normally
             recoverable. A mobile phone used 60% for work allows 60% of the VAT to be claimed, if the
@@ -382,7 +507,7 @@
             and reclaiming fuel VAT usually requires a fuel scale charge.
           </p>
 
-          <h2>Blocked expenses</h2>
+          <h2>Which expenses are blocked for VAT?</h2>
           <ul>
             <li>Business entertainment of UK clients.</li>
             <li>Most cars available for private use.</li>
@@ -395,7 +520,7 @@
             decided the expense is claimable.
           </p>
 
-          <h2>Worked example</h2>
+          <h2>Worked example: £120 gross expense with 80% business use</h2>
           <div class="table-wrap">
             <table>
               <caption>A &pound;120 gross expense at 20% with 80% business use</caption>
@@ -413,7 +538,7 @@
             </table>
           </div>
 
-          <h2>Records</h2>
+          <h2>What records do I need to reclaim VAT?</h2>
           <p>
             Keep the VAT invoice or receipt, note the business purpose, and record how any
             apportionment was calculated. If you use Making Tax Digital software, check that it
@@ -442,21 +567,42 @@
                 How do I work out the VAT on a gross receipt?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Multiply the gross amount by the VAT fraction. At 20% the fraction is 1/6, so a £120 gross expense contains £20 of VAT. At 5% the fraction is 1/21.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Multiply the gross amount by the VAT fraction. At 20% the fraction is 1/6, so a £120 gross expense contains £20 of VAT and £100 of net cost. At 5% the fraction is 1/21, so £105 gross contains £5 of VAT.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
                 Can I reclaim VAT on client entertaining?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Generally no for UK clients. Business entertainment is a blocked category. Some overseas entertaining can be treated differently, so check the specific rules before claiming.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Generally no. VAT on business entertainment for UK clients is blocked, so you cannot usually reclaim it. Some overseas entertaining can be treated differently, so check the specific rules before claiming and keep the invoices with your records.</div>
             </details>
             <details class="group">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
                 What if I use something partly privately?
                 <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Reclaim only the business proportion of the VAT, and keep a reasonable record of how you worked out the split. For cars and fuel, separate rules and scale charges apply.</div>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Reclaim only the business proportion of the VAT, and keep a reasonable record of how you worked out the split. For cars and fuel, separate rules and fuel scale charges apply, and VAT on most cars is blocked altogether.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                Can I reclaim VAT on a car or fuel?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">VAT on most cars available for private use is blocked, even if the car is also used for business. Fuel VAT can usually be reclaimed only if you apply the fuel scale charge or repay the private-use element. Check the car and fuel rules before claiming.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                What records do I need to reclaim VAT on expenses?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">Keep a valid VAT invoice for the expense, or a receipt where a simplified invoice is allowed, and note the business purpose. Record how any business-use percentage was worked out. If you use Making Tax Digital software, check it records the reclaimable proportion rather than the full VAT.</div>
+            </details>
+            <details class="group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 transition hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500">
+                How much VAT can I reclaim on a £120 expense with 80% business use?
+                <svg class="size-4 shrink-0 text-slate-400 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <div class="px-5 pb-5 text-sm leading-relaxed text-slate-600">A £120 gross expense at 20% contains £20 of VAT and £100 of net cost. With 80% business use, the reclaimable VAT is £16 and the non-reclaimable VAT is £4. The business bears the £4 as a cost unless a different apportionment applies.</div>
             </details>
           </div>
         </section>
@@ -502,7 +648,7 @@
               <span class="text-slate-500">(HMRC notice)</span>
             </li>
           </ul>
-          <p class="mt-4 text-xs text-slate-500">Sources checked 13 November 2026. Not tax or legal advice.</p>
+          <p class="mt-4 text-xs text-slate-500">Sources checked 19 December 2026. Not tax or legal advice.</p>
         </section>
 
 <div class="mt-12 max-w-3xl rounded-2xl border border-blue-200 bg-blue-50 p-6">
