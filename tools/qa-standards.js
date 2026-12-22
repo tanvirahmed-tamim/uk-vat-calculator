@@ -198,7 +198,7 @@ for (const loc of locs) {
 for (const missing of expected) add("sitemap.xml", `page missing from sitemap: ${missing}`);
 
 const pinnedLastmods = {
-  "/guides": "2026-12-13",
+  "/guides": "2026-12-22",
   "/guides/vat-on-energy-saving-materials": "2026-12-02",
   "/guides/vat-on-online-advertising-and-software": "2026-12-07",
   "/guides/vat-for-education": "2026-12-02",
